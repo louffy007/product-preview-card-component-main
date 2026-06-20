@@ -1,0 +1,131 @@
+:root {
+  --green-500: hsl(158, 36%, 37%);
+  --green-700: hsl(158, 42%, 18%);
+  --black: hsl(212, 21%, 14%);
+  --grey: hsl(228, 12%, 48%);
+  --cream: hsl(30, 38%, 92%);
+  --white: hsl(0, 0%, 100%);
+}
+html {
+  box-sizing: border-box;
+}
+*,
+*::before,
+*::after {
+  box-sizing: inherit;
+  margin: 0;
+}
+body {
+  font-family: "Montserrat", sans-serif;
+  background-color: var(--cream);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 10px;
+}
+h1,
+h2,
+h3 {
+  font-family: "Fraunces", serif;
+}
+
+.parfum__card {
+  display: flex;
+  width: 100%;
+  max-width: 670px;
+  background-color: var(--white);
+  border-radius: 8px;
+  overflow: hidden;
+}
+.image-parfum {
+  flex: 1 1 0;
+}
+.image-parfum img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.content {
+  flex: 1 1 0;
+}
+.inner-content {
+  flex-direction: column;
+  display: flex;
+  padding: 40px;
+  gap: 24px;
+}
+.content h2 {
+  font-size: 2.2rem;
+  color: var(--black);
+}
+.sub-title__card {
+  order: -1;
+  text-transform: uppercase;
+  letter-spacing: 0.4rem;
+  color: var(--grey);
+}
+.desc__card {
+  color: var(--grey);
+  line-height: 1.6;
+}
+.price__card {
+  display: flex;
+  align-items: center;
+  column-gap: 20px;
+  color: var(--grey);
+}
+.price__card p:first-child {
+  font-family: "Fraunces", serif;
+  font-size: 2rem;
+  color: var(--green-500);
+}
+.price__card p:last-child {
+  text-decoration: line-through;
+}
+
+.add-to-cart {
+  cursor: pointer;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  background-color: var(--green-500);
+  color: var(--white);
+  font-family: "Montserrat", sans-serif;
+  font-weight: 700;
+  padding: 14px 20px;
+  border: none;
+  border-radius: 8px;
+  transition: background-color 0.18s ease-in-out;
+}
+
+.add-to-cart:hover,
+.add-to-cart:active,
+.add-to-cart:focus-visible {
+  background-color: var(--green-700);
+}
+
+@media (max-width: 675px) {
+  .parfum__card {
+    flex-direction: column;
+    width: 90%;
+  }
+  .inner-content {
+    gap: 16px;
+  }
+  .content h2 {
+    font-size: 2rem;
+    line-height: 1;
+  }
+}
+.attribution {
+  margin-top: 10px;
+  font-size: 0.6875rem;
+  text-align: center;
+}
+.attribution a {
+  color: hsl(228, 45%, 44%);
+}
